@@ -9,16 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kareemsheik">
-    <img src="https://img.shields.io/badge/GitHub-kareemsheik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/kareemulla-sheik-687350275">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1E3A8A?style=for-the-badge&labelColor=0F172A" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:kareemsheik133@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-kareemsheik133%40gmail.com-1E3A8A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0F172A" alt="Email" />
   </a>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kareemsheik.kareemsheik&left_color=%230F172A&right_color=%2338BDF8&left_text=Profile%20Views" alt="Profile Views" />
 </p>
 
 ---
