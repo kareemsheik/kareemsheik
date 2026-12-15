@@ -1,10 +1,7 @@
 <p align="center">
-<<<<<<< HEAD
+
   <img src="./header.svg" alt="Kareem Sheik - Full-Stack Mobile & Backend Engineer | Cloud & AI Builder" width="100%" />
-=======
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=210&section=header&text=Kareem%20Sheik&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Mobile%20%26%20Backend%20Engineer%20%E2%80%A2%20Cloud%20%26%20AI%20Builder&descAlignY=60&descSize=17&animation=fadeIn" alt="Header Banner" />
->>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
-</p>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
