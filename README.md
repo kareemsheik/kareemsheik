@@ -25,18 +25,20 @@
 
 ## 👨‍💻 About Me
 
+I'm a **Full-Stack Software Engineer** passionate about shipping complete, production-ready products — from cross-platform mobile apps and async Python backends to cloud deployments and AI-powered systems.
+
+- 📱 **Mobile & Frontend:** Building responsive apps with **React Native, React, Angular, TypeScript & NativeWind**
+- ⚙️ **Backend & APIs:** Designing async REST backends with **Python, FastAPI, SQLAlchemy 2, Alembic & MySQL**
+- ☁️ **Cloud & DevOps:** Deploying containerized workloads using **AWS (ECS, S3, CloudFront), Docker, Nginx & GitHub Actions**
+- 🤖 **AI Engineering:** Building with **LLMs (Gemini API), RAG, embeddings, vector similarity & ML fundamentals from scratch**
+- 🧠 **Philosophy:** *Understand how systems work under the hood, then build things that solve real-world problems.*
+
 ```python
 class KareemSheik:
     def __init__(self):
         self.role = "Full-Stack Software Engineer (Mobile • Web • Backend • AI)"
-        self.focus = [
-            "Cross-platform Mobile Apps (React Native + TypeScript)",
-            "Production Async APIs (FastAPI, SQLAlchemy, MySQL, Docker)",
-            "Cloud Architecture & CI/CD (AWS ECS, S3, CloudFront, Nginx)",
-            "AI Engineering (LLMs, RAG, Embeddings, ML from Scratch)"
-        ]
         self.flagship_product = "DoorStep — Hyperlocal Delivery & Service Marketplace"
-        self.philosophy = "Understand how systems work under the hood, then ship things people actually use."
+        self.focus = ["React Native", "FastAPI", "AWS & Docker", "LLMs & RAG"]
 
     def current_mission(self) -> str:
         return "Bridging production full-stack engineering with intelligent AI/RAG systems."
@@ -149,7 +151,7 @@ Expanding from full-stack product engineering into **AI Systems Engineering** �
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh00710.workers.dev/graph?username=kareemsheik&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kareemsheik&theme=tokyo-night&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---

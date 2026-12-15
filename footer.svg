@@ -11,7 +11,12 @@
   </defs>
 
   <g clip-path="url(#clipFooter)">
-    <path d="M0,42 Q300,-8 600,38 T1200,32 L1200,110 L0,110 Z" fill="url(#footerGrad)"/>
-    <path d="M0,66 Q360,24 720,62 T1200,52 L1200,110 L0,110 Z" fill="#FFFFFF" fill-opacity="0.08"/>
+    <path d="M0,36 Q300,-4 600,32 T1200,26 L1200,110 L0,110 Z" fill="url(#footerGrad)"/>
+    <path d="M0,62 Q360,24 720,58 T1200,48 L1200,110 L0,110 Z" fill="#FFFFFF" fill-opacity="0.08"/>
+    <text x="600" y="76" text-anchor="middle" fill="#E0F2FE"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+          font-size="18" font-weight="600" letter-spacing="0.6">
+      Thanks for visiting!  •  Let's build something impactful together
+    </text>
   </g>
 </svg>
