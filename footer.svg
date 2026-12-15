@@ -1,0 +1,17 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <clipPath id="clipFooter">
+      <rect width="1200" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipFooter)">
+    <path d="M0,42 Q300,-8 600,38 T1200,32 L1200,110 L0,110 Z" fill="url(#footerGrad)"/>
+    <path d="M0,66 Q360,24 720,62 T1200,52 L1200,110 L0,110 Z" fill="#FFFFFF" fill-opacity="0.08"/>
+  </g>
+</svg>

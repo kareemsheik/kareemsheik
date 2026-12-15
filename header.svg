@@ -1,0 +1,52 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="clipHeader">
+      <rect width="1200" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clipHeader)">
+    <!-- Waving gradient background -->
+    <path d="M0,0 L1200,0 L1200,170 Q950,230 600,178 T0,185 Z" fill="url(#bgGrad)"/>
+    <!-- Subtle layered wave overlay -->
+    <path d="M0,145 Q300,205 600,155 T1200,145 L1200,220 L0,220 Z" fill="url(#waveGrad)"/>
+
+    <!-- Subtle decorative tech grid dots -->
+    <g fill="#FFFFFF" fill-opacity="0.12">
+      <circle cx="90" cy="45" r="2.5"/>
+      <circle cx="115" cy="45" r="2.5"/>
+      <circle cx="140" cy="45" r="2.5"/>
+      <circle cx="90" cy="70" r="2.5"/>
+      <circle cx="115" cy="70" r="2.5"/>
+      <circle cx="1060" cy="45" r="2.5"/>
+      <circle cx="1085" cy="45" r="2.5"/>
+      <circle cx="1110" cy="45" r="2.5"/>
+      <circle cx="1085" cy="70" r="2.5"/>
+      <circle cx="1110" cy="70" r="2.5"/>
+    </g>
+
+    <!-- Main Title -->
+    <text x="600" y="96" text-anchor="middle" fill="#FFFFFF"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+          font-size="54" font-weight="800" letter-spacing="1.2">
+      Kareem Sheik
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="138" text-anchor="middle" fill="#E0F2FE"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
+          font-size="19" font-weight="500" letter-spacing="0.6">
+      Full-Stack Mobile &amp; Backend Engineer  •  Cloud &amp; AI Builder
+    </text>
+  </g>
+</svg>
