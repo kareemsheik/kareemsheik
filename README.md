@@ -1,136 +1,163 @@
-# 👋 Hey, I'm a Software Developer!
-
-<h3 align="center">Building Digital Experiences • Exploring Intelligent Systems • Solving Real-World Problems</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Frontend+Developer;React+%7C+React+Native+%7C+Angular;Building+Real-World+Applications;Exploring+AI+%26+Machine+Learning;Learning+Cloud+%26+Scalable+Systems" alt="Typing SVG" />
-</p>
-
----
-
-## 🚀 About Me
-
-I'm a passionate Software Developer focused on building modern, scalable, and user-friendly applications.
-
-I enjoy transforming ideas into working products, exploring new technologies, and continuously improving my engineering skills.
-
-- 💻 Frontend development with **React, React Native, and Angular**
-- 📱 Building cross-platform mobile applications
-- ☁️ Exploring **AWS, cloud infrastructure, and deployment**
-- 🔧 Working with APIs, backend integrations, and application architecture
-- 🤖 Exploring **Artificial Intelligence, Machine Learning, Embeddings, and LLMs**
-- 🧠 Interested in understanding how technology works internally, not just how to use it.
-
-### 🎯 My Engineering Philosophy
-
-> Build things that solve real problems. Keep learning. Keep experimenting. Never stop improving.
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react,reactnative,angular,js,ts,html,css,redux" />
-</p>
-
-### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,mysql,postgres,firebase" />
-</p>
-
-### Cloud & Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,postman,linux" />
-</p>
-
-### AI & Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=python,numpy,pytorch" />
-</p>
-
-*Currently expanding my knowledge of embeddings, vector search, neural networks, and LLM-based applications.*
-
----
-
-## 🌟 Featured Projects
-
-### 📦 DoorStep — Delivery & Service Marketplace
-
-A real-world marketplace application connecting customers with service providers and delivery partners.
-
-- Customer and partner mobile application workflows.
-- Service discovery and booking experience.
-- Partner management and subscription functionality.
-- Payment and notification integrations.
-- AWS-based deployment and infrastructure.
-
-**Technologies:** React Native, Python, AWS, MySQL, Firebase.
-
-### 💡 More Projects
-
-I continuously work on projects involving frontend development, mobile applications, API integrations, and emerging technologies.
-
-Explore my repositories to see my experiments, implementations, and development journey.
-
----
-
-## ☁️ Cloud & Engineering
-
-Currently exploring and implementing concepts around:
-
-- AWS ECS and containerized deployments.
-- Amazon S3 and CloudFront.
-- Application deployment and CI/CD workflows.
-- Scalable backend architecture.
-- Database design and API integration.
-
----
-
-## 🤖 AI & Machine Learning Journey
-
-I'm expanding beyond traditional application development and exploring how modern AI systems work.
-
-Topics I'm learning and experimenting with:
-
-- Python for AI engineering.
-- Tokens and tokenization.
-- Vectors, embeddings, and tensors.
-- Dot product, L2 norm, and cosine similarity.
-- Semantic search and vector databases.
-- Neural networks and model training.
-- Retrieval-Augmented Generation (RAG).
-
-My focus is on understanding the fundamentals and building practical implementations.
-
----
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=210&section=header&text=Kareem%20Sheik&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Mobile%20%26%20Backend%20Engineer%20%E2%80%A2%20Cloud%20%26%20AI%20Builder&descAlignY=60&descSize=17&animation=fadeIn" alt="Header Banner" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+End-to-End+Mobile%2C+Web+%26+API+Ecosystems;React+Native+%7C+React+%7C+Angular+%7C+FastAPI+%7C+Python;Designing+Cloud-Native+Systems+on+AWS+%26+Docker;Engineering+AI%2C+Embeddings%2C+RAG+%26+LLM+Apps+from+First+Principles" alt="Typing SVG" />
+  </a>
 </p>
 
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and building meaningful technology.
-
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://github.com/kareemsheik">
+    <img src="https://img.shields.io/badge/GitHub-kareemsheik-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=kareemsheik&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+```python
+class KareemSheik:
+    def __init__(self):
+        self.role = "Full-Stack Software Engineer (Mobile • Web • Backend • AI)"
+        self.focus = [
+            "Cross-platform Mobile Apps (React Native + TypeScript)",
+            "Production Async APIs (FastAPI, SQLAlchemy, MySQL, Docker)",
+            "Cloud Architecture & CI/CD (AWS ECS, S3, CloudFront, Nginx)",
+            "AI Engineering (LLMs, RAG, Embeddings, ML from Scratch)"
+        ]
+        self.flagship_product = "DoorStep — Hyperlocal Delivery & Service Marketplace"
+        self.philosophy = "Understand how systems work under the hood, then ship things people actually use."
+
+    def current_mission(self) -> str:
+        return "Bridging production full-stack engineering with intelligent AI/RAG systems."
+```
+
+---
+
+## 🚀 Flagship Architecture — DoorStep Ecosystem
+
+A multi-app hyperlocal **delivery & service marketplace** engineered end-to-end across mobile, web, async backend, payments, and containerized cloud deployment.
+
+```mermaid
+flowchart LR
+    subgraph Clients["📱 Mobile & Web Clients"]
+        A["Customer App\n(React Native • TS)"]
+        B["Partner & Rider App\n(React Native • TS)"]
+        C["Admin Operations Portal\n(React • Vite • TS)"]
+        D["Support Portal\n(React • Nginx • Docker)"]
+    end
+
+    subgraph Backend["⚙️ Production API & Infra"]
+        E["FastAPI Async Backend\n(Python • SQLAlchemy 2 • Alembic)"]
+        F[("MySQL 8\nDatabase")]
+        G["AWS ECS • S3 • CloudFront\nDocker & GitHub Actions CI/CD"]
+    end
+
+    subgraph Integrations["🔌 Services"]
+        H["Razorpay Payments"]
+        I["Firebase & OTP Auth"]
+    end
+
+    A & B & C & D --> E
+    E --> F
+    E --> H & I
+    G -. Deploys & Scales .-> E
+```
+
+| Module | What It Does | Core Stack |
+| :--- | :--- | :--- |
+| **Customer App** (`doorStep`) | Service discovery, region-aware booking, orders & live tracking | React Native, TypeScript, NativeWind |
+| **Partner & Rider App** (`dsPartner`) | Merchant, hotel & delivery partner workflows, order fulfillment & subscriptions | React Native, TypeScript, NativeWind |
+| **Core API** (`doorStepbackend`) | Async REST API, schema migrations, regional pricing, OTP auth & Razorpay payments | Python, FastAPI, SQLAlchemy 2, Alembic, MySQL, Docker |
+| **Ops & Support Portals** (`doorstep-portal`, `doorstepsupport`) | Admin operations, catalog/region management & customer support dashboards | React, Vite, TypeScript, Nginx, Docker |
+
+---
+
+## 🤖 AI & Machine Learning Engineering Lab
+
+Expanding from full-stack product engineering into **AI Systems Engineering** — focusing on fundamentals first, then production LLM apps:
+
+| Track | What I'm Building & Mastering |
+| :--- | :--- |
+| **ML Foundations (From Scratch)** | Gradient descent, loss functions, parameter optimization, NumPy & PyTorch fundamentals |
+| **NLP & Representation** | Tokenization, dense embeddings, dot product, L2 norm, cosine similarity & semantic search |
+| **Applied GenAI & RAG** | Google Gemini API, vector databases, Retrieval-Augmented Generation (RAG) & AI-powered FastAPI services |
+
+---
+
+## 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="22%"><b>Frontend & Mobile</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,angular,ts,js,tailwind,vite,redux,html,css" height="36" />
+      <br/>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend & Data</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,mysql,postgres,firebase" height="36" />
+      <br/>
+      <img src="https://img.shields.io/badge/SQLAlchemy_2-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Alembic-1E293B?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=3395FF" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Cloud & DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,nginx,githubactions,git,github,linux,postman,vscode" height="36" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI & ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,pytorch" height="36" />
+      <br/>
+      <img src="https://img.shields.io/badge/Google_Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/RAG_%26_Embeddings-7C3AED?style=flat-square&logo=openai&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kareemsheik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kareemsheik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <b>Thanks for visiting my profile! ⭐</b>
+  <img src="https://streak-stats.demolab.com?user=kareemsheik&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kareemsheik&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  <b>Always open to collaborating on full-stack products, cloud systems, and AI engineering!</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer Banner" />
 </p>
