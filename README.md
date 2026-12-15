@@ -12,10 +12,10 @@
   <a href="https://github.com/kareemsheik">
     <img src="https://img.shields.io/badge/GitHub-kareemsheik-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/kareemulla-sheik-687350275">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:kareemsheik133@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=kareemsheik&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
