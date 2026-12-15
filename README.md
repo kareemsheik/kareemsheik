@@ -1,5 +1,9 @@
 <p align="center">
+<<<<<<< HEAD
   <img src="./header.svg" alt="Kareem Sheik - Full-Stack Mobile & Backend Engineer | Cloud & AI Builder" width="100%" />
+=======
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=210&section=header&text=Kareem%20Sheik&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Mobile%20%26%20Backend%20Engineer%20%E2%80%A2%20Cloud%20%26%20AI%20Builder&descAlignY=60&descSize=17&animation=fadeIn" alt="Header Banner" />
+>>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
 </p>
 
 <p align="center">
@@ -10,6 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/kareemsheik">
+<<<<<<< HEAD
     <img src="https://img.shields.io/badge/GitHub-kareemsheik-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/kareemulla-sheik-687350275">
@@ -19,6 +24,17 @@
     <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=kareemsheik.kareemsheik&left_color=%230F172A&right_color=%2338BDF8&left_text=Profile%20Views" alt="Profile Views" />
+=======
+    <img src="https://img.shields.io/badge/GitHub-kareemsheik-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/kareemulla-sheik-687350275">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:kareemsheik133@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=kareemsheik&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
+>>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
 </p>
 
 ---
@@ -140,8 +156,13 @@ Expanding from full-stack product engineering into **AI Systems Engineering** â€
 ## ðŸ“Š GitHub Analytics
 
 <p align="center">
+<<<<<<< HEAD
   <img height="165" src="https://github-readme-stats.shion.dev/api?username=kareemsheik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kareemsheik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+=======
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kareemsheik&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kareemsheik&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+>>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
 </p>
 
 <p align="center">
@@ -149,7 +170,11 @@ Expanding from full-stack product engineering into **AI Systems Engineering** â€
 </p>
 
 <p align="center">
+<<<<<<< HEAD
   <img src="https://github-readme-activity-graph.ashutosh00710.workers.dev/graph?username=kareemsheik&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+=======
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kareemsheik&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+>>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
 </p>
 
 ---
@@ -159,5 +184,9 @@ Expanding from full-stack product engineering into **AI Systems Engineering** â€
 </p>
 
 <p align="center">
+<<<<<<< HEAD
   <img src="./footer.svg" alt="Footer Banner" width="100%" />
+=======
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer Banner" />
+>>>>>>> 45f451acaee14e495fbf62f53c2dd2e51ecbe1be
 </p>
