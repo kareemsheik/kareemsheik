@@ -151,7 +151,11 @@ Expanding from full-stack product engineering into **AI Systems Engineering** â€
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kareemsheik&theme=tokyo-night&area=true&hide_border=true" alt="Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kareemsheik/kareemsheik/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kareemsheik/kareemsheik/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/kareemsheik/kareemsheik/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ---
